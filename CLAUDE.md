@@ -9,7 +9,7 @@ Linktree처럼 내 모든 링크를 한 페이지에 모아 두고
 - Next.js 16 (App Router)
 - Tailwind CSS
 - MongoDB Atlas (클릭 수 저장)
-- Vercel (배포)
+- Cloudflare Workers (배포, @opennextjs/cloudflare 어댑터 사용, GitHub 연동 자동 배포)
 
 ## 주요기능
 - 프로필 표시 (이름, 소개, 사진)
