@@ -1,4 +1,4 @@
-import LinkCard from "@/components/LinkCard";
+import LinkList from "@/components/LinkList";
 import ProfileHeader from "@/components/ProfileHeader";
 import { links, profile } from "@/data/profile";
 
@@ -15,13 +15,7 @@ export default function Home() {
       <div className="relative flex w-full max-w-sm flex-col">
         <ProfileHeader profile={profile} />
 
-        <ul className="mt-12 flex flex-col gap-4">
-          {links.map((link) => (
-            <li key={link.id}>
-              <LinkCard link={link} />
-            </li>
-          ))}
-        </ul>
+        <LinkList links={links} />
 
         <footer className="mt-auto pt-16 text-center text-xs tracking-[0.2em] text-[#3a2f2a]/35">
           링크나무
